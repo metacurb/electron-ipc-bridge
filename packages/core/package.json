@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@electron-ipc-bridge/shared": "workspace:*",
-    "electron": "^45.1.0",
+    "electron": "^45.5.0",
     "esbuild": "^0.28.2"
   }
 }
